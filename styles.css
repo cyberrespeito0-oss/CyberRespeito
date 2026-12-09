@@ -2601,4 +2601,35 @@ img {
     height: 46px;
     font-size: 2rem;
   }
+/* Correção da logo RESPEITO+ */
+.header .logo {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    visibility: visible;
+    opacity: 1;
+}
 
+.header .logo-icon {
+    display: flex !important;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.header .logo span {
+    display: inline-block;
+    visibility: visible;
+    opacity: 1;
+    background: linear-gradient(
+        135deg,
+        var(--primary-600),
+        var(--purple-600)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
