@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RESPEITO+ | Bullying: Não Fique em Silêncio</title>
+  <meta name="description"
+    content="Site educativo e interativo para conscientização sobre bullying, suas formas, consequências e como agir na escola e na internet.">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💙</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       1. CABEÇALHO (FIXED HEADER)
+       ========================================================================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">
+        <div class="logo-icon">💙</div>
+        <span>RESPEITO+</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#inicio" class="nav-link active">Início</a></li>
+          <li><a href="#chat-voz" class="nav-link">Apoio por Voz 🎙️</a></li>
+          <li><a href="#tipos" class="nav-link">Tipos</a></li>
+          <li><a href="#consequencias" class="nav-link">Consequências</a></li>
+          <li><a href="#como-ajudar" class="nav-link">Gestão Escolar</a></li>
+          <li><a href="#quiz-final" class="nav-link">Quiz</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" title="Alternar Modo Escuro"
+          aria-label="Alternar Modo Escuro">🌙</button>
+        <button class="btn btn-help btn-open-help" id="btn-header-help">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Preciso de ajuda</span>
+        </button>
+        <button id="mobile-toggle-btn" class="mobile-toggle-btn" aria-label="Abrir menu mobile">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       2. HERO / PÁGINA INICIAL
+       ========================================================================== -->
+  <section id="inicio" class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span>🛡️ Conscientização e Empatia</span>
+          </div>
+          <h1 class="hero-title">
+            BULLYING <span class="hero-title-gradient">NÃO É BRINCADEIRA.</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            Respeitar, acolher e ajudar pode transformar a vida de alguém.
+          </h2>
+          <p class="hero-description">
+            Bullying pode acontecer na escola, na internet e em vários outros ambientes. Reconhecer o problema é o
+            primeiro passo para combatê-lo.
+          </p>
+          <div class="hero-buttons">
+            <a href="#chat-voz" class="btn btn-primary">
+              <span>Conversar por Voz 🎙️</span>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#quiz-final" class="btn btn-secondary">
+              <span>Faça o quiz</span>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="hero-img-card">
+            <img src="assets/hero-illustration.png" alt="Logo Oficial RESPEITO+ - Bullying Não é Brincadeira"
+              width="520" height="520">
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Information Cards -->
+      <div class="stats-grid scroll-reveal">
+        <div class="stat-card">
+          <div class="stat-icon">🤝</div>
+          <div>
+            <div class="stat-number">Empatia</div>
+            <div class="stat-label">Colocar-se no lugar do outro constrói amizades saudáveis.</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🗣️</div>
+          <div>
+            <div class="stat-number">Voz</div>
+            <div class="stat-label">Quebrar o silêncio é a ferramenta mais poderosa contra a agressão.</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🌐</div>
+          <div>
+            <div class="stat-number">Respeito Web</div>
+            <div class="stat-label">Gentileza digital transforma a internet num ambiente seguro.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. CHAT DE VOZ COM IA ACOLHEDORA (100% ANÔNIMO)
+       ========================================================================== -->
+  <section id="chat-voz" class="section-padding">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Apoio Emocional Inteligente</span>
+        <h2 class="section-title">Chat de Voz com IA Acolhedora</h2>
+        <p class="section-subtitle">Converse, desabafe e tire dúvidas por voz ou texto com nossa IA de apoio, em um
+          espaço 100% anônimo e seguro:</p>
+      </div>
+
+      <div class="voice-chat-card scroll-reveal">
+        <div class="voice-header">
+          <div class="voice-status-info">
+            <div class="ai-avatar-icon">🤖</div>
+            <div>
+              <div class="voice-ai-title">IA Acolhedora RESPEITO+</div>
+              <div class="voice-privacy-badge">
+                <span>🔒 100% Anônimo & Seguro</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="voice-controls-top">
+            <button class="btn-tts-toggle" id="btn-tts-toggle" title="Alternar Voz da IA">
+              <span id="tts-icon">🔊</span> <span id="tts-label">Voz Ativada</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Sound Wave Animation Visualizer -->
+        <div class="sound-wave-box" id="sound-wave-box" title="Visualizador de Áudio">
+          <div class="wave-bar"></div>
+          <div class="wave-bar"></div>
+          <div class="wave-bar"></div>
+          <div class="wave-bar"></div>
+          <div class="wave-bar"></div>
+        </div>
+
+        <!-- Messages History Window -->
+        <div class="chat-messages-box" id="chat-messages-box">
+          <div class="chat-msg ai">
+            <div class="chat-msg-avatar">🤖</div>
+            <div class="chat-bubble">
+              <p>Olá! Eu sou o assistente de voz do <strong>RESPEITO+</strong>. Este espaço é 100% anônimo e seguro. ⚠️
+                <strong>Aviso Importante:</strong> Em qualquer situação de bullying ou desabafo, o primeiro e mais
+                seguro passo é procurar a <strong>Gestão Escolar</strong> (professores, orientadores e direção). Como
+                posso te apoiar hoje?
+              </p>
+              <div class="chat-bubble-actions">
+                <button class="btn-speak-bubble"
+                  onclick="speakText('Olá! Eu sou o assistente de voz do RESPEITO+. Este espaço é 100% anônimo e seguro. Em qualquer situação de bullying, o primeiro e mais seguro passo é procurar a Gestão Escolar. Como posso te apoiar hoje?')">🔊
+                  Ouvir novamente</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Chips Suggestions -->
+        <div class="quick-chips-wrapper">
+          <button class="chip-btn" data-prompt="Estou sofrendo bullying na escola e não sei o que fazer.">💬 Bullying na
+            escola</button>
+          <button class="chip-btn" data-prompt="Como posso ajudar um colega que está isolado?">🤝 Ajudar um
+            amigo</button>
+          <button class="chip-btn" data-prompt="O que fazer em caso de cyberbullying e ofensas na internet?">💻
+            Cyberbullying</button>
+          <button class="chip-btn" data-prompt="Tenho medo de ir para a aula amanha. Me dê um conselho.">🛡️ Medo da
+            escola</button>
+          <button class="chip-btn" data-prompt="Preciso de uma mensagem de apoio e coragem.">✨ Palavra de apoio</button>
+        </div>
+
+        <!-- Input Control Bar -->
+        <div class="chat-input-bar">
+          <button class="btn-mic" id="btn-mic" title="Falar por Voz (Clique para ativar o microfone)"
+            aria-label="Falar por Voz">
+            🎙️
+          </button>
+          <input type="text" id="chat-text-input" class="chat-input-field"
+            placeholder="Fale ou digite sua mensagem aqui..." autocomplete="off">
+          <button class="btn btn-primary" id="btn-chat-send" style="padding: 0.85rem 1.5rem;">
+            <span>Enviar</span>
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. TIPOS DE BULLYING
+       ========================================================================== -->
+  <section id="tipos" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Categorias</span>
+        <h2 class="section-title">Tipos de Bullying</h2>
+        <p class="section-subtitle">O bullying pode se manifestar de diversas formas. Conheça cada uma para saber
+          identificar:</p>
+      </div>
+
+      <div class="tipos-grid">
+        <div class="tipo-card scroll-reveal">
+          <div class="tipo-icon">👟</div>
+          <h3 class="tipo-name">Bullying Físico</h3>
+          <p class="tipo-desc">Qualquer violência corporal intencional, empurrões ou danificação de pertences.</p>
+        </div>
+
+        <div class="tipo-card scroll-reveal">
+          <div class="tipo-icon">🗣️</div>
+          <h3 class="tipo-name">Bullying Verbal</h3>
+          <p class="tipo-desc">Uso de apelidos pejorativos, xingamentos e piadas de mau gosto repetitivas.</p>
+        </div>
+
+        <div class="tipo-card scroll-reveal">
+          <div class="tipo-icon">🧠</div>
+          <h3 class="tipo-name">Bullying Psicológico</h3>
+          <p class="tipo-desc">Chantagens, intimidações, manipulação, perseguição e chantagem emocional.</p>
+        </div>
+
+        <div class="tipo-card scroll-reveal">
+          <div class="tipo-icon">👥</div>
+          <h3 class="tipo-name">Bullying Social</h3>
+          <p class="tipo-desc">Exclusão intencional de grupos, espalhar boatos e fofocas para isolar alguém.</p>
+        </div>
+
+        <div class="tipo-card scroll-reveal">
+          <div class="tipo-icon">📱</div>
+          <h3 class="tipo-name">Cyberbullying</h3>
+          <p class="tipo-desc">Agressões virtuais, montagens ofensivas e mensagens de ódio na internet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. MITO OU VERDADE?
+       ========================================================================== -->
+  <section id="mito-verdade" class="section-padding">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Desafio Interativo</span>
+        <h2 class="section-title">MITO OU VERDADE?</h2>
+        <p class="section-subtitle">Teste seus conhecimentos! Clique no botão correspondente para descobrir a resposta:
+        </p>
+      </div>
+
+      <div class="game-container scroll-reveal">
+        <div class="game-header">
+          <span style="font-weight:700; color:var(--text-muted);">Teste seu discernimento</span>
+          <span class="game-score-badge" id="mv-score">Pontuação: 0/5</span>
+        </div>
+
+        <div class="game-card-statement" id="mv-statement">
+          Carregando pergunta...
+        </div>
+
+        <div class="game-buttons">
+          <button class="btn-game btn-mito" id="btn-mito">
+            <span>❌ MITO</span>
+          </button>
+          <button class="btn-game btn-verdade" id="btn-verdade">
+            <span>✅ VERDADE</span>
+          </button>
+        </div>
+
+        <div class="game-feedback" id="mv-feedback"></div>
+
+        <div class="game-controls">
+          <button class="btn btn-primary" id="mv-next-btn" style="display:none;">
+            Próxima Afirmação ➔
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. CONSEQUÊNCIAS
+       ========================================================================== -->
+  <section id="consequencias" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Impacto na Saúde Mental</span>
+        <h2 class="section-title">O bullying pode deixar marcas.</h2>
+        <p class="section-subtitle">As consequências afetam o bem-estar emocional, social e acadêmico da vítima:</p>
+      </div>
+
+      <div class="consequencias-grid">
+        <div class="consequencia-card scroll-reveal">
+          <div class="consequencia-icon">😢</div>
+          <div>
+            <h3 class="consequencia-title">Tristeza</h3>
+            <p class="consequencia-desc">Sentimento contínuo de desânimo, choro frequente e perda de interesse.</p>
+          </div>
+        </div>
+
+        <div class="consequencia-card scroll-reveal">
+          <div class="consequencia-icon">😨</div>
+          <div>
+            <h3 class="consequencia-title">Medo</h3>
+            <p class="consequencia-desc">Receio constante de ir à escola, encontrar agressores ou interagir.</p>
+          </div>
+        </div>
+
+        <div class="consequencia-card scroll-reveal">
+          <div class="consequencia-icon">🚶‍♂️</div>
+          <div>
+            <h3 class="consequencia-title">Isolamento</h3>
+            <p class="consequencia-desc">Afastamento de amigos, família e atividades sociais que antes gostava.</p>
+          </div>
+        </div>
+
+        <div class="consequencia-card scroll-reveal">
+          <div class="consequencia-icon">📉</div>
+          <div>
+            <h3 class="consequencia-title">Baixa autoestima</h3>
+            <p class="consequencia-desc">Sentir que não tem valor, duvidar da própria capacidade e aparência.</p>
+          </div>
+        </div>
+
+        <div class="consequencia-card scroll-reveal">
+          <div class="consequencia-icon">💔</div>
+          <div>
+            <h3 class="consequencia-title">Ansiedade</h3>
+            <p class="consequencia-desc">Preocupação excessiva, tensão física, dores de cabeça e insônia.</p>
+          </div>
+        </div>
+
+        <div class="consequencia-card scroll-reveal">
+          <div class="consequencia-icon">📚</div>
+          <div>
+            <h3 class="consequencia-title">Dificuldade na escola</h3>
+            <p class="consequencia-desc">Queda nas notas, falta de concentração e vontade de faltar às aulas.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="empathy-banner scroll-reveal">
+        <p>💡 <strong>Mensagem Importante:</strong> "Cada pessoa reage de uma maneira diferente. Por isso, é importante
+          levar toda situação de bullying a sério."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. JORNADA DO RESPEITO
+       ========================================================================== -->
+  <section id="jornada" class="section-padding">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Experiência Interativa</span>
+        <h2 class="section-title">JORNADA DO RESPEITO</h2>
+        <p class="section-subtitle">Tome decisões em situações reais e veja o impacto das suas escolhas:</p>
+      </div>
+
+      <div class="jornada-container scroll-reveal">
+        <div class="jornada-progress">
+          <span>Etapas da Jornada</span>
+          <div class="jornada-step-dots">
+            <span class="step-dot active"></span>
+            <span class="step-dot"></span>
+            <span class="step-dot"></span>
+          </div>
+        </div>
+
+        <h3 class="jornada-scenario-title" id="jornada-title">Carregando situação...</h3>
+        <p id="jornada-text" style="font-size:1.1rem; color:var(--text-muted); margin-bottom:1.5rem;"></p>
+
+        <div class="jornada-options" id="jornada-options"></div>
+
+        <div class="jornada-result-box" id="jornada-result"></div>
+
+        <div style="display:flex; justify-content:flex-end; margin-top:1.5rem;">
+          <button class="btn btn-primary" id="jornada-next-btn" style="display:none;">
+            Próxima Situação ➔
+          </button>
+        </div>
+
+        <!-- Completion View -->
+        <div class="jornada-completion" id="jornada-completion">
+          <div class="completion-icon">🏆</div>
+          <h3 style="font-size:1.8rem; font-weight:800; margin-bottom:0.75rem;">Você completou a Jornada do Respeito!
+          </h3>
+          <p style="font-size:1.15rem; color:var(--text-muted); max-width:600px; margin:0 auto 2rem;">
+            Parabéns por escolher o respeito, a empatia e o acolhimento. Suas atitudes tornam a escola e o mundo um
+            lugar muito mais seguro!
+          </p>
+          <button class="btn btn-primary" id="jornada-restart-btn">
+            Refazer Jornada 🔄
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. COMO AJUDAR / MORAL DA EQUIPE
+       ========================================================================== -->
+  <section id="como-ajudar" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Apoio e Orientação</span>
+        <h2 class="section-title">Gestão Escolar</h2>
+        <p class="section-subtitle">A gestão da escola está sempre preparada para acolher, ouvir e solucionar qualquer
+          situação com sigilo e segurança:</p>
+      </div>
+
+      <!-- Intro Card -->
+      <div class="ajudar-intro-card scroll-reveal">
+        <div class="ajudar-icon">🏫</div>
+        <div class="ajudar-intro-text">
+          <h3 class="ajudar-title">Procure a equipe da escola</h3>
+          <p>Professores, coordenadores e orientadores educacionais estão preparados para atuar, acolher e resolver
+            situações de bullying com total sigilo e responsabilidade.</p>
+        </div>
+      </div>
+
+      <!-- MORAL / FEEDBACK SECTION -->
+      <div class="moral-section scroll-reveal">
+        <div class="moral-section-header">
+          <span class="moral-tag">⭐ Sua Opinião Importa</span>
+          <h3 class="moral-title">Deixe sua moral para a equipe!</h3>
+          <p class="moral-subtitle">Avalie e envie uma mensagem de apoio para cada membro da equipe escolar. Você pode
+            escolher ser anônimo ou se identificar.</p>
+        </div>
+
+        <div class="moral-team-grid" id="moral-team-grid">
+
+          <!-- Membro 1: Professor(a) -->
+          <div class="moral-member-card" data-member="professor">
+            <div class="moral-member-header">
+              <div class="moral-avatar">👨‍🏫</div>
+              <div>
+                <div class="moral-member-name">Professor(a)</div>
+                <div class="moral-member-role">Ensino e acolhimento em sala de aula</div>
+              </div>
+            </div>
+            <div class="moral-stars" data-member="professor">
+              <button class="star-btn" data-value="1" aria-label="1 estrela">★</button>
+              <button class="star-btn" data-value="2" aria-label="2 estrelas">★</button>
+              <button class="star-btn" data-value="3" aria-label="3 estrelas">★</button>
+              <button class="star-btn" data-value="4" aria-label="4 estrelas">★</button>
+              <button class="star-btn" data-value="5" aria-label="5 estrelas">★</button>
+            </div>
+            <textarea class="moral-textarea"
+              placeholder="Escreva uma mensagem de apoio ou sugestão para o(a) Professor(a)..." rows="3"
+              maxlength="300"></textarea>
+            <div class="moral-anon-row">
+              <label class="moral-anon-label">
+                <input type="checkbox" class="moral-anon-check" checked>
+                <span class="moral-anon-toggle"></span>
+                <span>Enviar como anônimo</span>
+              </label>
+              <div class="moral-name-input-wrapper">
+                <input type="text" class="moral-name-input" placeholder="Seu nome (opcional)" maxlength="40">
+              </div>
+            </div>
+            <button class="btn-moral-send" data-member="professor">Enviar Moral 💙</button>
+            <div class="moral-sent-feedback"></div>
+          </div>
+
+          <!-- Membro 2: Coordenador(a) -->
+          <div class="moral-member-card" data-member="coordenador">
+            <div class="moral-member-header">
+              <div class="moral-avatar">📋</div>
+              <div>
+                <div class="moral-member-name">Coordenador(a)</div>
+                <div class="moral-member-role">Gestão pedagógica e mediação escolar</div>
+              </div>
+            </div>
+            <div class="moral-stars" data-member="coordenador">
+              <button class="star-btn" data-value="1" aria-label="1 estrela">★</button>
+              <button class="star-btn" data-value="2" aria-label="2 estrelas">★</button>
+              <button class="star-btn" data-value="3" aria-label="3 estrelas">★</button>
+              <button class="star-btn" data-value="4" aria-label="4 estrelas">★</button>
+              <button class="star-btn" data-value="5" aria-label="5 estrelas">★</button>
+            </div>
+            <textarea class="moral-textarea"
+              placeholder="Escreva uma mensagem de apoio ou sugestão para o(a) Coordenador(a)..." rows="3"
+              maxlength="300"></textarea>
+            <div class="moral-anon-row">
+              <label class="moral-anon-label">
+                <input type="checkbox" class="moral-anon-check" checked>
+                <span class="moral-anon-toggle"></span>
+                <span>Enviar como anônimo</span>
+              </label>
+              <div class="moral-name-input-wrapper">
+                <input type="text" class="moral-name-input" placeholder="Seu nome (opcional)" maxlength="40">
+              </div>
+            </div>
+            <button class="btn-moral-send" data-member="coordenador">Enviar Moral 💙</button>
+            <div class="moral-sent-feedback"></div>
+          </div>
+
+          <!-- Membro 3: Orientador(a) -->
+          <div class="moral-member-card" data-member="orientador">
+            <div class="moral-member-header">
+              <div class="moral-avatar">🧭</div>
+              <div>
+                <div class="moral-member-name">Orientador(a) Educacional</div>
+                <div class="moral-member-role">Apoio emocional e orientação pessoal</div>
+              </div>
+            </div>
+            <div class="moral-stars" data-member="orientador">
+              <button class="star-btn" data-value="1" aria-label="1 estrela">★</button>
+              <button class="star-btn" data-value="2" aria-label="2 estrelas">★</button>
+              <button class="star-btn" data-value="3" aria-label="3 estrelas">★</button>
+              <button class="star-btn" data-value="4" aria-label="4 estrelas">★</button>
+              <button class="star-btn" data-value="5" aria-label="5 estrelas">★</button>
+            </div>
+            <textarea class="moral-textarea"
+              placeholder="Escreva uma mensagem de apoio ou sugestão para o(a) Orientador(a)..." rows="3"
+              maxlength="300"></textarea>
+            <div class="moral-anon-row">
+              <label class="moral-anon-label">
+                <input type="checkbox" class="moral-anon-check" checked>
+                <span class="moral-anon-toggle"></span>
+                <span>Enviar como anônimo</span>
+              </label>
+              <div class="moral-name-input-wrapper">
+                <input type="text" class="moral-name-input" placeholder="Seu nome (opcional)" maxlength="40">
+              </div>
+            </div>
+            <button class="btn-moral-send" data-member="orientador">Enviar Moral 💙</button>
+            <div class="moral-sent-feedback"></div>
+          </div>
+
+          <!-- Membro 4: Diretor(a) -->
+          <div class="moral-member-card" data-member="diretor">
+            <div class="moral-member-header">
+              <div class="moral-avatar">🏛️</div>
+              <div>
+                <div class="moral-member-name">Diretor(a)</div>
+                <div class="moral-member-role">Liderança e segurança da escola</div>
+              </div>
+            </div>
+            <div class="moral-stars" data-member="diretor">
+              <button class="star-btn" data-value="1" aria-label="1 estrela">★</button>
+              <button class="star-btn" data-value="2" aria-label="2 estrelas">★</button>
+              <button class="star-btn" data-value="3" aria-label="3 estrelas">★</button>
+              <button class="star-btn" data-value="4" aria-label="4 estrelas">★</button>
+              <button class="star-btn" data-value="5" aria-label="5 estrelas">★</button>
+            </div>
+            <textarea class="moral-textarea"
+              placeholder="Escreva uma mensagem de apoio ou sugestão para o(a) Diretor(a)..." rows="3"
+              maxlength="300"></textarea>
+            <div class="moral-anon-row">
+              <label class="moral-anon-label">
+                <input type="checkbox" class="moral-anon-check" checked>
+                <span class="moral-anon-toggle"></span>
+                <span>Enviar como anônimo</span>
+              </label>
+              <div class="moral-name-input-wrapper">
+                <input type="text" class="moral-name-input" placeholder="Seu nome (opcional)" maxlength="40">
+              </div>
+            </div>
+            <button class="btn-moral-send" data-member="diretor">Enviar Moral 💙</button>
+            <div class="moral-sent-feedback"></div>
+          </div>
+
+        </div><!-- /.moral-team-grid -->
+      </div><!-- /.moral-section -->
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       9. PRECISO DE AJUDA
+       ========================================================================== -->
+  <section id="ajuda-destaque" class="section-padding">
+    <div class="container">
+      <div class="banner-help scroll-reveal">
+        <h2 class="banner-help-title">Você não precisa enfrentar isso sozinho.</h2>
+        <p class="banner-help-text">
+          Se você está sofrendo bullying ou conhece alguém que esteja passando por isso, procure uma pessoa adulta de
+          confiança e peça ajuda.
+        </p>
+        <button class="btn btn-help btn-open-help" style="font-size:1.15rem; padding:1rem 2.25rem;">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Quero pedir ajuda</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE AJUDA -->
+  <div class="modal-overlay" id="help-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-txt">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Fechar Modal">✕</button>
+      <h3 class="modal-title" id="modal-title-txt">Como pedir ajuda agora?</h3>
+      <p class="modal-subtitle">Escolha um dos canais abaixo para conversar com alguém de confiança:</p>
+
+      <div class="help-options-list">
+        <div class="help-opt-item">
+          <div class="help-opt-icon">👨‍🏫</div>
+          <div>
+            <div class="help-opt-title">Professor(a) de sua confiança</div>
+            <div class="help-opt-desc">Converse ao final da aula ou peça um momento a sós.</div>
+          </div>
+        </div>
+
+        <div class="help-opt-item">
+          <div class="help-opt-icon">🏠</div>
+          <div>
+            <div class="help-opt-title">Pais ou Responsáveis</div>
+            <div class="help-opt-desc">Explique o que está acontecendo sem ter medo ou vergonha.</div>
+          </div>
+        </div>
+
+        <div class="help-opt-item">
+          <div class="help-opt-icon">📋</div>
+          <div>
+            <div class="help-opt-title">Orientador(a) Educacional</div>
+            <div class="help-opt-desc">A equipe pedagógica da escola sabe como intervir com sigilo.</div>
+          </div>
+        </div>
+
+        <div class="help-opt-item">
+          <div class="help-opt-icon">📞</div>
+          <div>
+            <div class="help-opt-title">Disque 100 / Canal de Direitos Humanos</div>
+            <div class="help-opt-desc">Serviço gratuito, anônimo e nacional de proteção a crianças e jovens.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-disclaimer">
+        <span>🔒 Garantia de Privacidade: Este site é 100% educativo e não coleta dados pessoais.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       10. QUIZ FINAL
+       ========================================================================== -->
+  <section id="quiz-final" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Avaliação de Aprendizado</span>
+        <h2 class="section-title">QUIZ FINAL</h2>
+        <p class="section-subtitle">Responda a 5 perguntas rápidas para testar o que você aprendeu:</p>
+      </div>
+
+      <div class="quiz-container scroll-reveal">
+        <div id="quiz-body">
+          <div class="quiz-header">
+            <div class="quiz-progress-bar-bg">
+              <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+            </div>
+            <h3 class="quiz-question-title" id="quiz-question-title">Carregando pergunta...</h3>
+          </div>
+
+          <div class="quiz-options" id="quiz-options"></div>
+        </div>
+
+        <!-- Quiz Result Screen -->
+        <div class="quiz-result-view" id="quiz-result-view">
+          <span style="font-size:1.1rem; font-weight:700; color:var(--text-muted);">Seu resultado no Quiz:</span>
+          <div class="quiz-score-badge" id="quiz-score-badge">5 / 5</div>
+          <p id="quiz-score-msg"
+            style="font-size:1.15rem; color:var(--text-main); margin-bottom:2rem; max-width:600px; margin-left:auto; margin-right:auto;">
+          </p>
+          <button class="btn btn-primary" id="quiz-restart-btn">Refazer Quiz 🔄</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       11. MENSAGEM POSITIVA & CONTADOR
+       ========================================================================== -->
+  <section id="mensagem-positiva" class="section-padding">
+    <div class="container">
+      <div class="positive-card scroll-reveal">
+        <p class="positive-quote">
+          "Uma atitude de respeito pode mudar o dia de alguém."
+        </p>
+
+        <div class="respect-btn-wrapper">
+          <button class="btn btn-primary" id="btn-respect" style="font-size:1.2rem; padding:1.1rem 2.5rem;">
+            Eu escolho respeitar 💙
+          </button>
+        </div>
+
+        <div class="counter-box">
+          <span>Atitudes de respeito hoje:</span>
+          <span class="counter-number" id="respect-counter">1.428</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       14. FAQ (PERGUNTAS FREQUENTES)
+       ========================================================================== -->
+  <section id="faq" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="section-tag">Tire suas dúvidas</span>
+        <h2 class="section-title">Perguntas Frequentes (FAQ)</h2>
+        <p class="section-subtitle">Dúvidas comuns sobre como identificar e agir em situações de bullying:</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item scroll-reveal">
+          <button class="faq-trigger">
+            <span>O que fazer se eu estiver sofrendo bullying?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-content">
+            <p class="faq-text">
+              Não guarde o sofrimento para você. Conte imediatamente para um professor, pai, mãe ou adulto de confiança
+              na escola. Lembre-se de que a culpa nunca é sua e que pedir ajuda é o primeiro passo para parar as
+              agressões.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal">
+          <button class="faq-trigger">
+            <span>Como posso ajudar um colega que passa por isso?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-content">
+            <p class="faq-text">
+              Ofereça apoio moral, não participe das agressões ou risadinhas e chame-o para se juntar ao seu grupo.
+              Ajude-o também a conversar com um adulto da escola.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal">
+          <button class="faq-trigger">
+            <span>O que é cyberbullying e como me proteger?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-content">
+            <p class="faq-text">
+              Cyberbullying é a prática de praticar ofensas ou humilhações na internet. Para se proteger: não responda a
+              provocações, tire print de tudo como prova e bloqueie os agressores.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal">
+          <button class="faq-trigger">
+            <span>Devo contar para um adulto se presenciar bullying?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-content">
+            <p class="faq-text">
+              Com certeza! Relatar o bullying a um adulto de confiança não é "fofoca", mas sim uma atitude de coragem
+              que protege vidas e encerra a violência.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item scroll-reveal">
+          <button class="faq-trigger">
+            <span>O bullying pode acontecer fora do ambiente escolar?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-content">
+            <p class="faq-text">
+              Sim. Pode ocorrer no bairro, em clubes, condomínios ou no ambiente virtual. Em todos os casos, as regras
+              de respeito e busca por apoio de adultos continuam valendo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       15. RODAPÉ (FOOTER)
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="logo">
+            <div class="logo-icon">💙</div>
+            <span>RESPEITO+</span>
+          </a>
+          <p class="footer-slogan">"Respeito começa com cada um de nós."</p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio" class="footer-link">Início</a></li>
+            <li><a href="#chat-voz" class="footer-link">Apoio por Voz 🎙️</a></li>
+            <li><a href="#tipos" class="footer-link">Tipos</a></li>
+            <li><a href="#consequencias" class="footer-link">Consequências</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Interatividade</h4>
+          <ul class="footer-links">
+            <li><a href="#mito-verdade" class="footer-link">Mito ou Verdade</a></li>
+            <li><a href="#jornada" class="footer-link">Jornada do Respeito</a></li>
+            <li><a href="#quiz-final" class="footer-link">Quiz Final</a></li>
+            <li><a href="#como-ajudar" class="footer-link">Gestão Escolar</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Apoio</h4>
+          <ul class="footer-links">
+            <li><a href="#ajuda-destaque" class="footer-link btn-open-help">Preciso de ajuda</a></li>
+            <li><a href="#faq" class="footer-link">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 RESPEITO+. Projeto educativo de conscientização sobre bullying.</p>
+        <p>Desenvolvido para criar ambientes escolares mais seguros e acolhedores.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+
+</html>
